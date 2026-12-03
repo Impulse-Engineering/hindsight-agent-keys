@@ -1,6 +1,6 @@
 # Two images from one pin: the API image (the default, last stage) and the UI image (--target ui).
 # scripts/upstream-ref.sh reads this pin, and the upstream-release workflow bumps it for both.
-FROM ghcr.io/vectorize-io/hindsight:1.1.0@sha256:50311d02b4d5d2b7c5242bd336edf8735df8374eaad496a92f49c83b37d2aa06 AS base
+FROM ghcr.io/vectorize-io/hindsight:1.3.1@sha256:b664c5365079f9c782f89d1bbe765709534c973bf02bd60c8f1fdcca9625aba3 AS base
 
 LABEL org.opencontainers.image.source="https://github.com/Impulse-Engineering/hindsight-agent-keys" \
       org.opencontainers.image.licenses="MIT"
